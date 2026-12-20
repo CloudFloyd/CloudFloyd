@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello world, I'm CloudFloyd
 
-<!--
-**CloudFloyd/CloudFloyd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer. Less talk, more commits.
 
-Here are some ideas to get you started:
+> Good evening! Shipping small and often. Mostly C & Linux. Never far from music. Native Arabic, conversational Turkish. 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 Based in Baltimore, MD, USA
+- 🎯 Interested in databases and CLI design
+- 💬 Ask me about Python
+- 🔭 Currently building a weekend experiment
+- 🔨 Building a side project that keeps growing
+- 📚 Learning Lua and Lua
+- ⚡ I debug better after coffee.
+- Python & FastAPI
+- Rust & Linux
+- Python & Django
+- Rust & WebAssembly
+- TypeScript & Next.js
+- HTML & CSS
+- TypeScript & React
